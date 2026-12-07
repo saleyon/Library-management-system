@@ -6,7 +6,7 @@ loans, due dates, and overdue fines.
 ## Technology Stack
 
 - Python
-- Flask
+- Streamlit
 - SQLite
 - HTML and CSS
 - Bootstrap
